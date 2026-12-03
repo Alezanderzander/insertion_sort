@@ -1,4 +1,6 @@
-arr=[17, 28, 54, 83, 62]
+import random; data = [random.randint(0, 1000) for _ in range(100)]
+print("unsorted data:", data)
+
 def insertionSort(arr):
     for i in range(1, len(arr)):
         key = arr[i]
@@ -9,4 +11,4 @@ def insertionSort(arr):
         arr[keyCheck +1] = key
     return arr
 
-print(insertionSort(arr))
+print("\nsorted data:" , insertionSort(data))
